@@ -1,0 +1,172 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ */
+/* Theme tokens — ported verbatim from ubora-template design system.  */
+/* ------------------------------------------------------------------ */
+:root {
+  --bg: #ffffff;
+  --bg2: #f7f7f8;
+  --soft: #f7f7f8;
+  --card: #ffffff;
+  --panel: #ffffff;
+  --panel2: #f4f4f5;
+  --fg: #0a0a0b;
+  --mut: #5f6168;
+  --line: rgba(10, 10, 11, 0.09);
+  --line2: rgba(10, 10, 11, 0.16);
+  --grid: rgba(10, 10, 11, 0.055);
+  --acc: #cbf23d;
+  --ink: #3d5700;
+  --glow: rgba(150, 190, 0, 0.18);
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #09090a;
+  --bg2: #0f0f11;
+  --soft: #0f0f11;
+  --card: #111113;
+  --panel: #131315;
+  --panel2: #1a1a1d;
+  --fg: #f4f4f5;
+  --mut: #9a9ba2;
+  --line: rgba(255, 255, 255, 0.08);
+  --line2: rgba(255, 255, 255, 0.15);
+  --grid: rgba(255, 255, 255, 0.045);
+  --ink: #cbf23d;
+  --glow: rgba(203, 242, 61, 0.16);
+  color-scheme: dark;
+}
+
+/* Expose theme tokens as Tailwind utilities (bg-bg, text-fg, border-line…). */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg2: var(--bg2);
+  --color-soft: var(--soft);
+  --color-card: var(--card);
+  --color-panel: var(--panel);
+  --color-panel2: var(--panel2);
+  --color-fg: var(--fg);
+  --color-mut: var(--mut);
+  --color-line: var(--line);
+  --color-line2: var(--line2);
+  --color-acc: var(--acc);
+  --color-ink: var(--ink);
+
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    transition:
+      background-color 0.4s,
+      color 0.4s;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  a {
+    color: var(--fg);
+    text-decoration: none;
+  }
+
+  section[id] {
+    scroll-margin-top: 64px;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Keyframes — ported verbatim from the template.                     */
+/* ------------------------------------------------------------------ */
+@keyframes ub-rv {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  [data-rv] {
+    animation: ub-rv linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+  }
+}
+
+@keyframes ub-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+@keyframes ub-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ub-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 var(--glow);
+  }
+  50% {
+    box-shadow: 0 0 0 10px transparent;
+  }
+}
+
+@keyframes ub-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes ub-pkt {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(var(--d, 200px));
+    opacity: 0;
+  }
+}
+
+/* Fallback reveal for browsers without scroll-driven animations. */
+@supports not (animation-timeline: view()) {
+  [data-rv] {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.6s ease,
+      transform 0.6s ease;
+  }
+  [data-rv].in {
+    opacity: 1;
+    transform: none;
+  }
+}

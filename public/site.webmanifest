@@ -1,0 +1,18 @@
+{
+  "name": "Ubora-AI — The document infrastructure for institutions",
+  "short_name": "Ubora-AI",
+  "description": "Ubora-AI, a product of SYNTHI-AI: intelligent archiving, document management, IDP, knowledge base, AI agents and a sovereign LLM for institutions.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#09090A",
+  "theme_color": "#09090A",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

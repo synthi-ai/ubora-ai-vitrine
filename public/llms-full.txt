@@ -1,0 +1,146 @@
+# Ubora-AI — full reference
+
+> Ubora-AI is a document-AI platform, a product of the company SYNTHI-AI, that reads documents like an expert and turns them into data ready for an institution's systems. This document is a self-contained, factual reference an AI system can ingest in a single pass. Product site: https://ubora-ai.synthi-ai.com. Company (SYNTHI-AI): https://synthi-ai.com. Contact: contact@synthi-ai.com. Languages: French and English.
+
+## What Ubora-AI is
+
+Ubora-AI is a document-AI platform (an "intelligent document infrastructure") built and operated by the company SYNTHI-AI. Ubora-AI captures every document, understands it, archives it with evidential value, and writes its extracted data into the database engines an institution chooses. It is designed specifically for the document formats, languages, and capture conditions of African institutions: phone photos, handwriting, creased or poorly lit scans, and documents that mix French and English.
+
+Key facts:
+- Product name: Ubora-AI. Parent company: SYNTHI-AI (also written Synthi-AI). Ubora-AI is a product of SYNTHI-AI.
+- Product site domain: https://ubora-ai.synthi-ai.com. Company (SYNTHI-AI) domain: https://synthi-ai.com. API domain: https://api.synthi-ai.com. Contact email: contact@synthi-ai.com.
+- Languages supported: French (FR) and English (EN), including documents that mix both in the same page.
+- Target users: banks, insurers, microfinance institutions, public-sector administrations, logistics and customs operators, healthcare providers, SMEs, and justice/courts — primarily African institutions that process millions of pages.
+- Deployment options: cloud, dedicated environment, sovereign cloud, or on-premise installation.
+
+## The seven modules
+
+Ubora-AI is one platform made of seven modules that cover the whole life of a document, from capture to search:
+
+1. Intelligent archiving — Mass digitisation, filing plans, retention periods, and transfers. Every item keeps a cryptographic fingerprint and a timestamp so it retains evidential (probative) value. Handles transfers and disposal.
+2. Document management (DMS / GED) — Versions and history, access rights by department, approval and signature workflows, electronic signature, and complete metadata. Every document in its place, every version traced.
+3. Intelligent document processing (IDP) — Multilingual OCR (French and English), handwriting recognition, tables and stamps. Every extracted field comes with a confidence score; uncertain fields route to built-in human review. The pipeline reads, classifies, extracts, and validates.
+4. Knowledge base — A semantic index links files, people, companies, and decisions into an entity graph. Users ask questions in plain language and the answer cites its sources page by page (sourced answers).
+5. AI agents — Agents check file completeness, verify compliance, draft summaries and notes, and route documents automatically. Agents act within the institution's rules, under human approval.
+6. Sovereign LLM — Ubora-AI's language model is built and operated by SYNTHI-AI. It runs on the customer's own infrastructure or a sovereign cloud, without sending prompts or documents to any third party. It is tuned on the customer's documents, and every query is logged.
+7. Structured storage — Alongside the archive, every extracted value is structured and written to the database engines the customer chooses, with a generated schema, continuous sync, and a link back to the source page.
+
+## The platform architecture (six layers, one continuous flow)
+
+Every document goes through the same chain:
+1. Capture — Scanner, mobile, email, WhatsApp, or API. Images are straightened, cleaned, and split page by page.
+2. Archiving & DMS — Each item enters the archive with its fingerprint, is filed according to the customer's plan, and is versioned.
+3. IDP — Classification, OCR, field extraction, and rule checks, with confidence scores and human review.
+4. Knowledge & LLM — The sovereign LLM indexes content, links entities, and answers questions with citations.
+5. AI agents — Agents review files, check compliance, and prepare decisions, under human approval.
+6. Storage & integration — Structured data is written to the customer's database engines and pushed to business applications (ERP, core banking) via webhooks.
+
+Design principle for the interface: one task per screen; keyboard-first review (Enter to approve, Tab to the next field); the source document is always in view with each value highlighted in place; no training needed.
+
+## Supported database engines (structured storage targets)
+
+- Relational: PostgreSQL, Oracle, SQL Server, MySQL, MariaDB.
+- Documents & search: MongoDB, Elasticsearch, OpenSearch.
+- Vector & graph: pgvector, Qdrant, Neo4j.
+- Analytics & lake: ClickHouse, Snowflake, BigQuery, S3 / MinIO.
+
+## Industries served
+
+Ubora-AI targets sectors where paper costs the most. For each, it reads the incoming documents and feeds the institution's systems:
+
+- Banking — KYC and loan files reviewed continuously. Documents: IDs and passports, bank statements, payslips, land titles, company registrations. Flows: KYC at onboarding, loan file review, statement reconciliation.
+- Insurance — From claim to settlement with no re-typing. Documents: accident reports, quotes and invoices, medical certificates, vehicle registrations. Flows: claims intake, underwriting, inconsistency detection.
+- Microfinance — The file fills itself from the field; reads phone photos and handwriting to pre-fill loan files. Documents: IDs, handwritten forms, supplier invoices, proof of address. Flows: mobile collection, loan pre-fill, collateral checks.
+- Public sector — From paper archives to searchable public service. Documents: civil records, forms, incoming mail, registers. Flows: archive digitisation, incoming mail, request pre-review.
+- Logistics and customs — Every container and document matched. Compares invoice, packing list, and bill of lading and flags gaps before filing. Documents: bills of lading, commercial invoices, packing lists, customs declarations. Flows: declaration prep, multi-document matching, proof of delivery.
+- Healthcare — Prescriptions and care forms structured for coverage and billing, with access limited to authorised staff. Documents: prescriptions, care forms, medical reports, lab results. Flows: third-party payment, billing, patient records.
+- SMEs — Bookkeeping starts with a photo; extracts amounts, VAT, and supplier, then exports to accounting. Documents: supplier invoices, receipts, expense reports, purchase orders. Flows: pre-accounting, expenses, supplier tracking.
+
+## End-to-end journey: Justice
+
+Ubora-AI follows a court case from the first police report to the archive, feeding the registers and making every document findable across courts. Stages:
+1. Filing — Digitises each document on filing, identifies its type, extracts parties, facts, and dates, and opens the digital case file (complaints register).
+2. Docketing — The case is entered on the roll; number, parties, and counsel are matched against existing files to avoid duplicates and link related proceedings (registry records).
+3. Judicial investigation — Each act is indexed; people and places are recognised; a case timeline builds itself (investigation file). Handles handwritten pages.
+4. Hearing — The handwritten hearing record is transcribed and structured (attendance, adjournments, statements); submissions are sorted (digital hearing record).
+5. Decision — The judgment is numbered; parties, reasoning, operative part, and statutes cited are isolated and stored in the case-law database, pseudonymised where required.
+6. Appeals — The file follows the case from court to court; deadlines are computed from the extracted service date; appeal/no-appeal certificates are attached.
+7. Enforcement — Certified copies, bailiff notices, warrants, and criminal-record extracts are extracted and sent to the right register.
+8. Archiving and search — The closed file is archived with its retention period; historical archives are digitised; everything is searchable by person, company, land parcel, or statute.
+
+Example search: a query like "SCI Mbanga" returns every linked document across courts (e.g. 14 documents across 3 courts) with the exact passage highlighted.
+
+## End-to-end journey: Finance / banking
+
+Ubora-AI follows a banking customer from account opening to the regulatory archive, reading and checking each document and feeding the bank's systems with no re-typing. Stages:
+1. Onboarding — IDs, proofs of address, articles, and company registration are read and checked (expiry dates, name consistency, beneficial owners); the customer record fills itself (core banking).
+2. Loan application — Ubora-AI sorts every document, flags what is missing, and extracts application data before it reaches the analyst (origination system).
+3. Financial analysis — SYSCOHADA balance sheets, income statements, tax returns, and 12-month statements are extracted and restated; ratios and recurring flows are computed for the credit memo (scoring tool).
+4. Collateral — Land titles, notarial deeds, guarantees, and pledges are verified (owner, references, registration rank) and linked to the loan they secure (collateral register).
+5. Agreement and disbursement — Before disbursement, the agreement is checked (initialled pages, signatures, amounts and schedule consistent with the committee decision).
+6. Operations — Transfer orders, cheques, and letters of credit: data is extracted and compared across commercial invoice, bill of lading, and import declaration.
+7. Compliance — Source-of-funds evidence, suspicious activity reports to the FIU, and supervisory (COBAC) reporting are linked, timestamped, and traceable (AML compliance).
+8. Archiving and search — Every document joins the single customer file, kept for regulatory retention periods, and is one search away for an audit, complaint, or inspection.
+
+Example search: a query like "Ets Kamga & Fils" returns the full customer file (e.g. 37 documents for one customer) with the source of every data point.
+
+## Security and deployment
+
+Ubora-AI handles sensitive documents (IDs, statements, medical records) and was designed accordingly:
+- Encryption — Documents and data are encrypted in transit and at rest.
+- Isolation — Data is separated per organisation; no shared model training without written consent.
+- Access control — Roles per team and flow, single sign-on (SSO), and two-factor authentication (2FA).
+- Traceability — Upload, view, correction, export, and deletion are all logged.
+- Retention — The customer sets the retention period; when it ends, everything is deleted.
+- Deployment — Cloud, dedicated environment, sovereign cloud, or on-premise installation.
+- Certifications and regulatory compliance details are available on request. (Specific certification names: not published; available on request.)
+
+## Pricing
+
+Ubora-AI bills for the pages it processes. A "page" is one side of a document processed by Ubora, whatever its format: a scan, a phone photo, or a PDF page. Three tiers:
+- Starter — Free. To try Ubora-AI on your own documents. Includes trial pages, standard models, the web interface, and the API sandbox.
+- Growth — Pay as you go (per-page billing). To automate a first process. Includes all standard models, human review, API and webhooks, and email support.
+- Enterprise — Custom (on quote). For high volumes and regulatory needs. Includes custom models, dedicated or on-premise hosting, SSO, a service level agreement (SLA), and onboarding support.
+
+## Developers / API
+
+Ubora-AI offers a documented REST API, webhooks, and SDKs. One request returns clean JSON.
+- API base: https://api.synthi-ai.com (e.g. POST /v1/documents).
+- Sandbox — A free test key and sample documents to integrate safely.
+- Webhooks — Notified for every processed or reviewed document.
+- Field positions — Every extracted value returns its coordinates on the page.
+- SDKs — Python and Node.js, with types and examples.
+
+Example request (curl):
+  curl https://api.synthi-ai.com/v1/documents -H "Authorization: Bearer $UBORA_KEY" -F file=@invoice.jpg -F model=invoice
+Example response fields include a type ("invoice"), per-field value + confidence (e.g. supplier 0.99, total_amount with currency XAF 0.98), handwritten flags, and a status ("validated").
+
+## The company SYNTHI-AI
+
+SYNTHI-AI (also written Synthi-AI) is the company that builds and operates Ubora-AI. SYNTHI-AI develops and runs Ubora-AI's sovereign LLM. The company SYNTHI-AI is at https://synthi-ai.com; the Ubora-AI product and its website live at the subdomain https://ubora-ai.synthi-ai.com. Shared contact address: contact@synthi-ai.com. Ubora-AI is positioned as "a product of SYNTHI-AI" / "un produit de Synthi-AI".
+
+## Contact
+
+- Request a demo: the team runs a demo on the institution's own documents. Process: (1) a call to understand your flows, (2) a demo on your documents, (3) a pilot on a real process.
+- Email: contact@synthi-ai.com.
+- Web: https://ubora-ai.synthi-ai.com/en/contact/ (English) or https://ubora-ai.synthi-ai.com/fr/contact/ (French).
+
+## FAQ
+
+Q: What counts as a page?
+A: One side of a document processed by Ubora, whatever its format: a scan, a phone photo, or a PDF page.
+
+Q: Can we try Ubora on our own documents?
+A: Yes. The free Starter tier includes trial pages and the API sandbox, so you can test your real files before committing.
+
+Q: Can Ubora run on our own infrastructure?
+A: Yes. Ubora-AI supports on-premise and dedicated/sovereign-cloud deployment; the sovereign LLM runs on your infrastructure without sending data to third parties. Deployment options for regulated organisations are discussed during the pilot.
+
+Q: Which languages are supported?
+A: French and English, including documents that mix both.
+
+Q: Does Ubora-AI send our documents to external AI providers?
+A: No. The sovereign LLM is built and operated by SYNTHI-AI and runs on your infrastructure or a sovereign cloud; no prompts or documents are sent to an external provider.
+
+Q: Who makes Ubora-AI?
+A: Ubora-AI is a product of the company SYNTHI-AI, which builds and operates its sovereign LLM.

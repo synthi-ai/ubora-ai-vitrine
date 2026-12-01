@@ -1,0 +1,29 @@
+# Ubora-AI
+
+> Ubora-AI is a document-AI platform, a product of the company SYNTHI-AI, that captures every document, reads it like an expert, archives it with evidential value and writes its data to the databases institutions choose. It is built for the document formats, languages (French and English) and capture conditions of African institutions — banks, insurers, microfinance, public sector, logistics and customs, healthcare, SMEs and justice. Product site: https://ubora-ai.synthi-ai.com (bilingual, /fr and /en). Company: SYNTHI-AI at https://synthi-ai.com.
+
+Ubora-AI combines seven modules — intelligent archiving, document management (DMS/GED), intelligent document processing (IDP), a knowledge base, AI agents, a sovereign on-premise LLM, and structured storage — into one continuous pipeline from capture to search. The sovereign LLM is built and operated by SYNTHI-AI and runs on the customer's own infrastructure or a sovereign cloud, without sending prompts or documents to any third party.
+
+## Core pages (English; replace /en/ with /fr/ for French)
+
+- [Home — document infrastructure for institutions](https://ubora-ai.synthi-ai.com/en/): What Ubora-AI is, the seven modules, and how a document flows from capture to structured data.
+- [Platform](https://ubora-ai.synthi-ai.com/en/platform/): The six-layer architecture — capture, archiving & DMS, IDP, knowledge & sovereign LLM, AI agents, storage & integration.
+- [Security](https://ubora-ai.synthi-ai.com/en/security/): Encryption in transit and at rest, per-organisation data isolation, access control (SSO, 2FA), full traceability, retention control, and cloud / sovereign / on-premise deployment.
+- [Pricing](https://ubora-ai.synthi-ai.com/en/pricing/): Three tiers — Starter (free), Growth (pay-as-you-go, per page), Enterprise (custom, dedicated or on-premise). Includes a pricing FAQ.
+- [Developers](https://ubora-ai.synthi-ai.com/en/developers/): Documented REST API (api.synthi-ai.com), webhooks, Python and Node.js SDKs, field-position coordinates, and a free sandbox.
+- [Contact](https://ubora-ai.synthi-ai.com/en/contact/): Request a demo on your own documents. Email contact@synthi-ai.com.
+
+## Industries
+
+- [Industries overview](https://ubora-ai.synthi-ai.com/en/sectors/): Banking, insurance, microfinance, public sector, logistics & customs, healthcare and SMEs — with the documents processed and typical flows per sector.
+
+## End-to-end journeys
+
+- [Justice](https://ubora-ai.synthi-ai.com/en/justice/): A case from the first police report to the archive — filing, docketing, judicial investigation, hearing, decision, appeals, enforcement, and searchable archiving across courts.
+- [Finance / banking](https://ubora-ai.synthi-ai.com/en/finance/): A banking customer from account opening to the regulatory archive — onboarding/KYC, loan application, financial analysis, collateral, agreement & disbursement, operations, AML compliance, and archiving.
+
+## About
+
+- Ubora-AI is a product of SYNTHI-AI (alternate spelling: Synthi-AI). The company SYNTHI-AI is at https://synthi-ai.com; the Ubora-AI product site is at https://ubora-ai.synthi-ai.com.
+- Contact: contact@synthi-ai.com. API: https://api.synthi-ai.com.
+- Languages: French (fr) and English (en), including documents that mix both.
